@@ -1,0 +1,24 @@
+{
+  "id": "lmm-custom",
+  "factoryId": "web-selector",
+  "version": 2,
+  "arguments": {
+    "name": "LMM",
+    "description": "个人实测可用源",
+    "iconUrl": "",
+    "searchConfig": {
+      "searchUrl": "https://www.lmm21.com/index.php/ajax/suggest?mid=1&wd={keyword}",
+      "rawBaseUrl": "https://www.lmm21.com/",
+      "subjectFormatId": "a",
+      "selectorSubjectFormatJsonPathIndexed": {
+        "selectNames": "$.list[*]['name']",
+        "selectLinks": "$.list[*]['id']",
+        "linkTemplate": "/index.php/vod/detail/id/{value}.html"
+      },
+      "selectorChannelFormatNoChannel": {
+        "selectEpisodes": "div[class*=\"module-player-list\"] a[href*=\"/play/\"]",
+        "matchEpisodeSortFromName": "第\\s*(?<ep>.+)\\s*[话集]"
+      }
+    }
+  }
+}

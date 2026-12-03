@@ -1,0 +1,25 @@
+{
+  "id": "isekai-dongman",
+  "factoryId": "web-selector",
+  "version": 2,
+  "arguments": {
+    "name": "异世界动漫",
+    "description": "个人实测可用源",
+    "iconUrl": "",
+    "searchConfig": {
+      "searchUrl": "https://www.dmmiku.com/index.php/vod/search.html?wd={keyword}&submit=",
+      "rawBaseUrl": "",
+      "subjectFormatId": "a",
+      "selectorSubjectFormatA": {
+        "selectLists": "body > div.container > div.left_row.fl > div.pannel.search_box.clearfix > ul.vodlist.clearfix > li > div.searchlist_img > a"
+      },
+      "channelFormatId": "index-grouped",
+      "selectorChannelFormatFlattened": {
+        "selectChannelNames": "#NumTab > a",
+        "selectEpisodeLists": "#playlistbox",
+        "selectEpisodesFromList": "a",
+        "matchEpisodeSortFromName": "第\\s*(?<ep>.+)\\s*[话集]"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "fengche-dongman",
+  "factoryId": "web-selector",
+  "version": 2,
+  "arguments": {
+    "name": "风车动漫",
+    "description": "个人实测可用源",
+    "iconUrl": "",
+    "searchConfig": {
+      "searchUrl": "https://dmfengche.cc/search/-------------.html?wd={keyword}",
+      "rawBaseUrl": "",
+      "subjectFormatId": "a",
+      "selectorSubjectFormatIndexed": {
+        "selectNames": "div.info > p:first-child > a",
+        "selectLinks": "div.info > p:last-child > span > a"
+      },
+      "channelFormatId": "index-grouped",
+      "selectorChannelFormatFlattened": {
+        "selectChannelNames": ".mxianlu.animate__animated.animate__fadeInUp > a",
+        "selectEpisodeLists": ".jisu",
+        "selectEpisodesFromList": "a",
+        "matchEpisodeSortFromName": "第\\s*(?<ep>.+)\\s*[话集]"
+      }
+    }
+  }
+}

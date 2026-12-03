@@ -1,0 +1,24 @@
+{
+  "id": "moonci-custom",
+  "factoryId": "web-selector",
+  "version": 2,
+  "arguments": {
+    "name": "月次元",
+    "description": "个人实测可用源",
+    "iconUrl": "",
+    "searchConfig": {
+      "searchUrl": "https://www.moonci.com/index.php/ajax/suggest?mid=1&wd={keyword}",
+      "rawBaseUrl": "https://www.moonci.com/",
+      "subjectFormatId": "a",
+      "selectorSubjectFormatJsonPathIndexed": {
+        "selectNames": "$.list[*]['name']",
+        "selectLinks": "$.list[*]['id']",
+        "linkTemplate": "/anime/{value}.html"
+      },
+      "selectorChannelFormatNoChannel": {
+        "selectEpisodes": "div.hl-play-source ul.hl-plays-list a[href*=\"/play/\"]",
+        "matchEpisodeSortFromName": "第\\s*(?<ep>.+)\\s*[话集]"
+      }
+    }
+  }
+}

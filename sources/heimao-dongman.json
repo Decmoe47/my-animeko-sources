@@ -1,0 +1,26 @@
+{
+  "id": "heimao-dongman",
+  "factoryId": "web-selector",
+  "version": 2,
+  "arguments": {
+    "name": "黑猫动漫",
+    "description": "个人实测可用源",
+    "iconUrl": "",
+    "searchConfig": {
+      "searchUrl": "https://m.baimaodm.com/s_all?kw={keyword}&pagesize=24&pageindex={page}",
+      "rawBaseUrl": "",
+      "subjectFormatId": "a",
+      "selectorSubjectFormatIndexed": {
+        "selectNames": ".item > .itemtext",
+        "selectLinks": ".item > a"
+      },
+      "channelFormatId": "index-grouped",
+      "selectorChannelFormatFlattened": {
+        "selectChannelNames": "#play_tabs .menu0 li",
+        "selectEpisodeLists": "#main0 .movurl",
+        "selectEpisodesFromList": "a",
+        "matchEpisodeSortFromName": "第\\s*(?<ep>.+)\\s*[话集]"
+      }
+    }
+  }
+}

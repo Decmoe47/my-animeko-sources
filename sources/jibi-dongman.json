@@ -1,0 +1,25 @@
+{
+  "id": "jibi-dongman",
+  "factoryId": "web-selector",
+  "version": 2,
+  "arguments": {
+    "name": "叽哔动漫",
+    "description": "个人实测可用源",
+    "iconUrl": "",
+    "searchConfig": {
+      "searchUrl": "https://www.jibi.cc/index.php/vod/search.html?wd={keyword}",
+      "rawBaseUrl": "https://www.jibi.cc/",
+      "subjectFormatId": "a",
+      "selectorSubjectFormatA": {
+        "selectLists": "div.module-card-item-title > a"
+      },
+      "channelFormatId": "index-grouped",
+      "selectorChannelFormatFlattened": {
+        "selectChannelNames": ".module-tab-item.tab-item span",
+        "selectEpisodeLists": ".module-play-list-content",
+        "selectEpisodesFromList": "a",
+        "matchEpisodeSortFromName": "第\\s*(?<ep>\\d+)"
+      }
+    }
+  }
+}
