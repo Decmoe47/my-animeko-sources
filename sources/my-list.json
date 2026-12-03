@@ -17,6 +17,5 @@
   {"upstream": "majosissi", "id": "wedm", "name": "wedm"},
   {"upstream": "majosissi", "id": "mifun", "name": "MiFun"},
   {"upstream": "kazumi", "id": "kazumi-dm84", "name": "DM84", "aliases": ["动漫巴士"], "channelNames": "ul.play_from li"},
-  {"upstream": "kazumi", "id": "kazumi-lmm", "name": "路漫漫", "aliases": ["LMM"], "channelNames": "div.module-tab-content > div.module-tab-item > span"},
-  {"upstream": "kazumi", "id": "kazumi-moonci", "name": "月次元", "aliases": ["moonci", "月之祠"], "channelNames": ".hl-plays-from a"}
+  {"upstream": "kazumi", "id": "kazumi-lmm", "name": "路漫漫", "aliases": ["LMM"], "channelNames": "div.module-tab-content > div.module-tab-item > span"}
 ]
