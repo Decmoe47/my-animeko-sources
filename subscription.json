@@ -1096,45 +1096,6 @@
       "factoryId": "web-selector",
       "id": "kazumi-lmm",
       "version": 2
-    },
-    {
-      "arguments": {
-        "description": "KazumiRules / moonci · https://www.moonci.com/",
-        "iconUrl": "https://www.moonci.com/favicon.ico",
-        "name": "月次元",
-        "searchConfig": {
-          "channelFormatId": "index-grouped",
-          "matchVideo": {
-            "addHeadersToVideo": {
-              "referer": "",
-              "userAgent": ""
-            },
-            "cookies": "",
-            "enableNestedUrl": true,
-            "matchNestedUrl": "(?i)^https?://[^?#]+(?:m3u8|vip|xigua\\.php)[^?#]*\\?",
-            "matchVideoUrl": "(?i)^https?://(?!.*https?://).+(?:\\.(?:m3u8|mp4|mkv|webm|flv)(?:$|[?#])|(?:akamaized|bilivideo|bdxiguavod)\\b)"
-          },
-          "rawBaseUrl": "https://www.moonci.com/",
-          "searchUrl": "https://www.moonci.com/index.php/ajax/suggest?mid=1&wd={keyword}",
-          "selectorChannelFormatFlattened": {
-            "matchChannelName": "",
-            "matchEpisodeSortFromName": "^\\s*(?:第\\s*)?(?<ep>\\d+(?:\\.\\d+)?)\\s*(?:[话話集期]|$)",
-            "selectChannelNames": ".hl-plays-from a",
-            "selectEpisodeLists": "div[class*=\"hl-play-source\"] ul[class*=\"hl-plays-list\"]",
-            "selectEpisodesFromList": "a[href*=\"/play/\"]"
-          },
-          "selectorSubjectFormatJsonPathIndexed": {
-            "linkTemplate": "https://www.moonci.com/anime/{value}.html",
-            "selectLinks": "$.list[*].id",
-            "selectNames": "$.list[*].name"
-          },
-          "subjectFormatId": "json-path-indexed",
-          "userAgent": ""
-        }
-      },
-      "factoryId": "web-selector",
-      "id": "kazumi-moonci",
-      "version": 2
     }
   ],
   "schemaVersion": 2
