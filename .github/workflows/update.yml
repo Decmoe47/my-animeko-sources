@@ -1,0 +1,44 @@
+name: Update Animeko subscription
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - sources/my-list.json
+      - 'scripts/**'
+      - .github/workflows/update.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: my-animeko-sources-${{ github.repository }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Test the build and update the subscription
+        run: |
+          python -m unittest discover -s scripts/tests
+          python scripts/build.py
+      - name: Commit the updated subscription
+        run: |
+          git add -- subscription.json
+          if git diff --cached --quiet; then
+            echo "Subscription is unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Animeko subscription"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"

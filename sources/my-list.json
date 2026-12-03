@@ -1,0 +1,22 @@
+[
+  {"upstream": "creamycake", "id": "xifan-dongman-next", "name": "稀饭动漫 Next", "aliases": ["稀饭动漫Next"]},
+  {"upstream": "creamycake", "id": "2k-dongman", "name": "2k动漫", "aliases": ["2K 动漫"]},
+  {"upstream": "creamycake", "id": "dida-yingshi", "name": "嘀嗒影视"},
+  {"upstream": "creamycake", "id": "qisefan", "name": "七色番"},
+  {"upstream": "creamycake", "id": "jibi-dongman", "name": "叽哔动漫"},
+  {"upstream": "creamycake", "id": "senzhiwu-dongman", "name": "森之屋动漫"},
+  {"upstream": "creamycake", "id": "dongman-gongheguo", "name": "动漫共和国"},
+  {"upstream": "creamycake", "id": "haixing-dongman", "name": "海星动漫"},
+  {"upstream": "creamycake", "id": "dilidili", "name": "嘀哩嘀哩"},
+  {"upstream": "creamycake", "id": "fanqie-dongman", "name": "番茄动漫"},
+  {"upstream": "majosissi", "id": "qiuzhi-dongman", "name": "秋之动漫"},
+  {"upstream": "majosissi", "id": "zhuiju-yingyuan", "name": "追剧影院"},
+  {"upstream": "majosissi", "id": "fengche-dongman", "name": "风车动漫"},
+  {"upstream": "majosissi", "id": "heimao-dongman", "name": "黑猫动漫"},
+  {"upstream": "majosissi", "id": "yishijie-dongman", "name": "异世界动漫"},
+  {"upstream": "majosissi", "id": "wedm", "name": "wedm"},
+  {"upstream": "majosissi", "id": "mifun", "name": "MiFun"},
+  {"upstream": "kazumi", "id": "kazumi-dm84", "name": "DM84", "aliases": ["动漫巴士"], "channelNames": "ul.play_from li"},
+  {"upstream": "kazumi", "id": "kazumi-lmm", "name": "路漫漫", "aliases": ["LMM"], "channelNames": "div.module-tab-content > div.module-tab-item > span"},
+  {"upstream": "kazumi", "id": "kazumi-moonci", "name": "月次元", "aliases": ["moonci", "月之祠"], "channelNames": ".hl-plays-from a"}
+]

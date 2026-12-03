@@ -1,8 +1,16 @@
-# Animeko 个人数据源订阅
+# Animeko 数据源订阅
 
-整理了实际可用且无验证的数据源，并补充 DM84、LMM、月次元三个从 KazumiRules 转换的源。
+收录 20 个 Animeko 在线数据源，包括来自 KazumiRules 的 DM84、路漫漫（LMM）和月次元。
 
-## 订阅地址
+## 添加订阅
+
+打开 Animeko 的「设置 → 数据源管理 → 数据源订阅」，复制下方任一地址添加。
+
+**国内直连（由 GH-Proxy 转发）**
+
+```text
+https://gh-proxy.com/https://raw.githubusercontent.com/Decmoe47/my-animeko-sources/main/subscription.json
+```
 
 **GitHub 原始地址**
 
@@ -10,33 +18,9 @@
 https://raw.githubusercontent.com/Decmoe47/my-animeko-sources/main/subscription.json
 ```
 
-**国内直连（gh-proxy）**
+## 上游来源
 
-```text
-https://gh-proxy.com/https://raw.githubusercontent.com/Decmoe47/my-animeko-sources/main/subscription.json
-```
+- [creamycake-anime/animeko-subs](https://github.com/creamycake-anime/animeko-subs)
+- [MajoSissi/animeko-source](https://github.com/MajoSissi/animeko-source)
+- [Predidit/KazumiRules](https://github.com/Predidit/KazumiRules)
 
-## 数据源及来源
-
-| 数据源 | 来源仓库 |
-|---|---|
-| 稀饭动漫 Next | [creamycake-anime/animeko-subs](https://github.com/creamycake-anime/animeko-subs) |
-| 2k动漫 | [creamycake-anime/animeko-subs](https://github.com/creamycake-anime/animeko-subs) |
-| 嘀嗒影视 | [creamycake-anime/animeko-subs](https://github.com/creamycake-anime/animeko-subs) |
-| 七色番 | [creamycake-anime/animeko-subs](https://github.com/creamycake-anime/animeko-subs) |
-| 叽哔动漫 | [creamycake-anime/animeko-subs](https://github.com/creamycake-anime/animeko-subs) |
-| 森之屋动漫 | [creamycake-anime/animeko-subs](https://github.com/creamycake-anime/animeko-subs) |
-| 动漫共和国 | [creamycake-anime/animeko-subs](https://github.com/creamycake-anime/animeko-subs) |
-| 海星动漫 | [creamycake-anime/animeko-subs](https://github.com/creamycake-anime/animeko-subs) |
-| 嘀哩嘀哩 | [creamycake-anime/animeko-subs](https://github.com/creamycake-anime/animeko-subs) |
-| 番茄动漫 | [creamycake-anime/animeko-subs](https://github.com/creamycake-anime/animeko-subs) |
-| 秋之动漫 | [MajoSissi/animeko-source](https://github.com/MajoSissi/animeko-source) |
-| 追剧影视（上游名称：追剧影院） | [MajoSissi/animeko-source](https://github.com/MajoSissi/animeko-source) |
-| 风车动漫 | [MajoSissi/animeko-source](https://github.com/MajoSissi/animeko-source) |
-| 黑猫动画（上游名称：黑猫动漫） | [MajoSissi/animeko-source](https://github.com/MajoSissi/animeko-source) |
-| 异世界动漫 | [MajoSissi/animeko-source](https://github.com/MajoSissi/animeko-source) |
-| wedm | [MajoSissi/animeko-source](https://github.com/MajoSissi/animeko-source) |
-| MiFUN（上游名称：MiFun） | [MajoSissi/animeko-source](https://github.com/MajoSissi/animeko-source) |
-| DM84 | [Predidit/KazumiRules](https://github.com/Predidit/KazumiRules) |
-| LMM | [Predidit/KazumiRules](https://github.com/Predidit/KazumiRules) |
-| 月次元（moonci） | [Predidit/KazumiRules](https://github.com/Predidit/KazumiRules) |
