@@ -8,7 +8,7 @@
         "arguments": {
           "name": "追剧影院",
           "description": "",
-          "iconUrl": "",
+          "iconUrl": "https://pp.myapp.com/ma_icon/0/icon_54336988_1716806007/256",
           "searchConfig": {
             "searchUrl": "https://pzlyw.com/vodsearch/{keyword}----------1---.html",
             "rawBaseUrl": "",
@@ -33,7 +33,7 @@
         "arguments": {
           "name": "嘀哩嘀哩",
           "description": "",
-          "iconUrl": "",
+          "iconUrl": "https://bkimg.cdn.bcebos.com/pic/c2fdfc039245d688d43f36eaa0986a1ed21b0ef48e71?x-bce-process=image/format,f_auto/quality,Q_70/resize,m_lfit,limit_1,w_536",
           "searchConfig": {
             "searchUrl": "https://dilidili.io/search?q={keyword}",
             "rawBaseUrl": "https://dilidili.io/",
@@ -83,7 +83,7 @@
         "arguments": {
           "name": "森之屋动漫",
           "description": "",
-          "iconUrl": "",
+          "iconUrl": "https://senfun.in/static/senfun/mxtheme/images/favicon.png",
           "searchConfig": {
             "searchUrl": "https://senfun.in/search.html?wd={keyword}",
             "rawBaseUrl": "https://senfun.in/",
@@ -130,7 +130,7 @@
         "arguments": {
           "name": "海星动漫",
           "description": "",
-          "iconUrl": "",
+          "iconUrl": "https://www.haixingdmx.com/hdst/hx_pic/favicon.ico",
           "searchConfig": {
             "searchUrl": "https://www.haixingdmx.com/s_all?ex=1&kw={keyword}",
             "rawBaseUrl": "https://www.haixingdmx.com/",
@@ -155,7 +155,7 @@
         "arguments": {
           "name": "wedm",
           "description": "",
-          "iconUrl": "",
+          "iconUrl": "https://www.vdm5.com/favicon.ico",
           "searchConfig": {
             "searchUrl": "https://www.vdm5.com/search_-------------.html?wd={keyword}",
             "rawBaseUrl": "",
@@ -180,7 +180,7 @@
         "arguments": {
           "name": "秋之动漫",
           "description": "",
-          "iconUrl": "",
+          "iconUrl": "https://syimg.3dmgame.com/uploadimg/ico/2024/0705/1720161268791112.png",
           "searchConfig": {
             "searchUrl": "https://www.akianime.cc/bgmsearch/-------------.html?wd={keyword}",
             "rawBaseUrl": "",
@@ -206,7 +206,7 @@
         "arguments": {
           "name": "黑猫动漫",
           "description": "",
-          "iconUrl": "",
+          "iconUrl": "https://m.baimaodm.com/hdst/hm_pic/favicon.ico",
           "searchConfig": {
             "searchUrl": "https://m.baimaodm.com/s_all?kw={keyword}&pagesize=24&pageindex={page}",
             "rawBaseUrl": "",
@@ -257,7 +257,7 @@
         "arguments": {
           "name": "番茄动漫",
           "description": "",
-          "iconUrl": "",
+          "iconUrl": "https://www.fqdm.cc/upload/mxprocms/20240530-1/3d17fab3cb763e6ad7031974bf87f322.jpg",
           "searchConfig": {
             "searchUrl": "https://www.fqdm.cc/index.php/vod/search.html?wd={keyword}",
             "rawBaseUrl": "https://www.fqdm.cc/",
@@ -282,7 +282,7 @@
         "arguments": {
           "name": "七色番",
           "description": "",
-          "iconUrl": "",
+          "iconUrl": "https://www.7sefun.top/favicon.ico",
           "searchConfig": {
             "searchUrl": "https://www.7sefun.top/vodsearch/-------------.html?wd={keyword}",
             "rawBaseUrl": "https://www.7sefun.top/",
@@ -308,7 +308,7 @@
         "arguments": {
           "name": "异世界动漫",
           "description": "",
-          "iconUrl": "",
+          "iconUrl": "https://www.dmmiku.com/template/conch/asset/img/favicon.png",
           "searchConfig": {
             "searchUrl": "https://www.dmmiku.com/index.php/vod/search.html?wd={keyword}&submit=",
             "rawBaseUrl": "",
@@ -357,7 +357,7 @@
         "arguments": {
           "name": "嘀嗒影视",
           "description": "",
-          "iconUrl": "",
+          "iconUrl": "https://www.didahd.pro/template/mytheme/statics/img/favicon.ico",
           "searchConfig": {
             "searchUrl": "https://www.didahd.pro/search/-------------.html?wd={keyword}&submit=",
             "rawBaseUrl": "https://www.didahd.pro/",
@@ -383,7 +383,7 @@
         "arguments": {
           "name": "叽哔动漫",
           "description": "",
-          "iconUrl": "",
+          "iconUrl": "https://www.jibi.cc/upload/mxprocms/20240530-1/811f55cb787194c59e3f6d1d8724571c.jpg",
           "searchConfig": {
             "searchUrl": "https://www.jibi.cc/index.php/vod/search.html?wd={keyword}",
             "rawBaseUrl": "https://www.jibi.cc/",
@@ -408,7 +408,7 @@
         "arguments": {
           "name": "2k动漫",
           "description": "",
-          "iconUrl": "",
+          "iconUrl": "https://www.2kdm.org/favicon.ico",
           "searchConfig": {
             "searchUrl": "https://www.mutefun.tv/index.php/ajax/suggest?mid=1&wd={keyword}",
             "rawBaseUrl": "https://www.mutefun.tv/",
@@ -437,7 +437,7 @@
         "arguments": {
           "name": "风车动漫",
           "description": "",
-          "iconUrl": "",
+          "iconUrl": "https://dmfengche.cc/template/zhiyan/assets/favicon.ico",
           "searchConfig": {
             "searchUrl": "https://dmfengche.cc/search/-------------.html?wd={keyword}",
             "rawBaseUrl": "",
@@ -463,7 +463,7 @@
         "arguments": {
           "name": "MiFun",
           "description": "",
-          "iconUrl": "",
+          "iconUrl": "https://ugc.hitv.com/1/230324151010E2CA349174CE432E9353E29DE5C0EQ0NF/sVoWeL0.png?mxtheme/images/favicon.png",
           "searchConfig": {
             "searchUrl": "https://ios.mifun.org/vodsearch/?wd={keyword}",
             "rawBaseUrl": "https://ios.mifun.org/",
@@ -489,7 +489,7 @@
         "arguments": {
           "name": "稀饭动漫Next",
           "description": "",
-          "iconUrl": "https://next.xifanacg.com/favicon.ico",
+          "iconUrl": "https://dm1.xfdm.pro/upload/site/20240308-1/813e41f81d6f85bfd7a44bf8a813f9e5.png",
           "searchConfig": {
             "baseUrl": "https://api.xifanacg.com/",
             "headers": "apikey: sb_publishable_OBIVAWACIX6lPXrO98_z24_HcsmalkA\nAuthorization: Bearer sb_publishable_OBIVAWACIX6lPXrO98_HcsmalkA",
