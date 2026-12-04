@@ -71,6 +71,7 @@
     "name": "风车动漫(里番)",
     "replace": {
       "arguments": {
+        "description": "有广告",
         "searchConfig": {
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1",
           "matchVideo": {
