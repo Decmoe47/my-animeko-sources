@@ -475,7 +475,7 @@
         "channelTiers": {
           "在线": 5
         },
-        "description": "",
+        "description": "有广告",
         "iconUrl": "https://bkimg.cdn.bcebos.com/pic/c2fdfc039245d688d43f36eaa0986a1ed21b0ef48e71?x-bce-process=image/format,f_auto/quality,Q_70/resize,m_lfit,limit_1,w_536",
         "name": "嘀哩嘀哩",
         "searchConfig": {
@@ -597,72 +597,6 @@
     },
     {
       "arguments": {
-        "description": "不行就梯子",
-        "iconUrl": "https://syimg.3dmgame.com/uploadimg/ico/2024/0705/1720161268791112.png",
-        "name": "秋之动漫",
-        "searchConfig": {
-          "channelFormatId": "index-grouped",
-          "defaultResolution": "1080P",
-          "defaultSubtitleLanguage": "CHS",
-          "filterByEpisodeSort": true,
-          "filterBySubjectName": true,
-          "matchVideo": {
-            "addHeadersToVideo": {
-              "referer": "",
-              "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3"
-            },
-            "cookies": "quality=1080",
-            "enableNestedUrl": true,
-            "matchNestedUrl": "^.+(m3u8|vip|xigua\\.php).+\\?",
-            "matchVideoUrl": "(^http(s)?:\\/\\/(?!.*http(s)?:\\/\\/).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?)|(akamaized)|(bilivideo.com)|(.+if=1&url=(?<v>.+))"
-          },
-          "onlySupportsPlayers": [],
-          "rawBaseUrl": "",
-          "requestInterval": 3000,
-          "searchRemoveSpecial": true,
-          "searchUrl": "https://www.akianime.cc/bgmsearch/-------------.html?wd={keyword}",
-          "searchUseOnlyFirstWord": false,
-          "searchUseSubjectNamesCount": 1,
-          "selectMedia": {
-            "distinguishChannelName": true,
-            "distinguishSubjectName": true
-          },
-          "selectorChannelFormatFlattened": {
-            "matchChannelName": "^(?<ch>.+?)(\\d+)?$",
-            "matchEpisodeSortFromName": "第\\s*(?<ep>.+)\\s*[话集]",
-            "selectChannelNames": ".anthology-tab > div.swiper-wrapper > a",
-            "selectEpisodeLinksFromList": "",
-            "selectEpisodeLists": ".anthology-list-box",
-            "selectEpisodesFromList": "a"
-          },
-          "selectorChannelFormatNoChannel": {
-            "matchEpisodeSortFromName": "第\\s*(?<ep>.+)\\s*[话集]",
-            "selectEpisodeLinks": "",
-            "selectEpisodes": "#glist-1 > div.module-blocklist.scroll-box.scroll-box-y > div > a"
-          },
-          "selectorSubjectFormatA": {
-            "preferShorterName": true,
-            "selectLists": ".detail-info.rel.flex-auto.lightSpeedIn > a"
-          },
-          "selectorSubjectFormatIndexed": {
-            "preferShorterName": true,
-            "selectLinks": ".detail-info.rel.flex-auto.lightSpeedIn > a",
-            "selectNames": ".detail-info.rel.flex-auto.lightSpeedIn > a"
-          },
-          "selectorSubjectFormatJsonPathIndexed": {
-            "preferShorterName": true,
-            "selectLinks": "$[*]['url', 'link']",
-            "selectNames": "$[*]['title','name']"
-          },
-          "subjectFormatId": "indexed"
-        }
-      },
-      "factoryId": "web-selector",
-      "id": "qiuzhi-dongman",
-      "version": 2
-    },
-    {
-      "arguments": {
         "description": "",
         "iconUrl": "https://pp.myapp.com/ma_icon/0/icon_54336988_1716806007/256",
         "name": "追剧影院",
@@ -730,8 +664,8 @@
     {
       "arguments": {
         "description": "",
-        "iconUrl": "https://dmfengche.cc/template/zhiyan/assets/favicon.ico",
-        "name": "风车动漫",
+        "iconUrl": "https://dmfc002.cc/template/zhiyan/assets/favicon.ico",
+        "name": "风车动漫(里番)",
         "searchConfig": {
           "channelFormatId": "index-grouped",
           "defaultResolution": "720P",
@@ -752,7 +686,7 @@
           "rawBaseUrl": "",
           "requestInterval": 3000,
           "searchRemoveSpecial": true,
-          "searchUrl": "https://dmfengche.cc/search/-------------.html?wd={keyword}",
+          "searchUrl": "https://dmfc002.cc/see.html?wd={keyword}",
           "searchUseOnlyFirstWord": false,
           "searchUseSubjectNamesCount": 1,
           "selectMedia": {
@@ -762,7 +696,7 @@
           "selectorChannelFormatFlattened": {
             "matchChannelName": "^(?<ch>.+?)(\\d+)?$",
             "matchEpisodeSortFromName": "第\\s*(?<ep>.+)\\s*[话集]",
-            "selectChannelNames": ".mxianlu.animate__animated.animate__fadeInUp > a",
+            "selectChannelNames": ".mxianlu > a",
             "selectEpisodeLinksFromList": "",
             "selectEpisodeLists": ".jisu",
             "selectEpisodesFromList": "a"
@@ -770,11 +704,11 @@
           "selectorChannelFormatNoChannel": {
             "matchEpisodeSortFromName": "第\\s*(?<ep>.+)\\s*[话集]",
             "selectEpisodeLinks": "",
-            "selectEpisodes": ".jisu > a"
+            "selectEpisodes": "#glist-1 > div.module-blocklist.scroll-box.scroll-box-y > div > a"
           },
           "selectorSubjectFormatA": {
             "preferShorterName": true,
-            "selectLists": ""
+            "selectLists": "div.info p:nth-child(5) a"
           },
           "selectorSubjectFormatIndexed": {
             "preferShorterName": true,
@@ -858,66 +792,6 @@
       },
       "factoryId": "web-selector",
       "id": "heimao-dongman",
-      "version": 2
-    },
-    {
-      "arguments": {
-        "description": "",
-        "iconUrl": "https://www.dmmiku.com/template/conch/asset/img/favicon.png",
-        "name": "异世界动漫",
-        "searchConfig": {
-          "channelFormatId": "index-grouped",
-          "filterByEpisodeSort": true,
-          "filterBySubjectName": true,
-          "matchVideo": {
-            "addHeadersToVideo": {
-              "referer": "",
-              "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3"
-            },
-            "cookies": "quality=1080",
-            "enableNestedUrl": true,
-            "matchNestedUrl": "^.+(m3u8|vip|xigua\\.php).+\\?",
-            "matchVideoUrl": "(^http(s)?:\\/\\/(?!.*http(s)?:\\/\\/).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?)|(akamaized)|(bilivideo.com)"
-          },
-          "rawBaseUrl": "",
-          "searchUrl": "https://www.dmmiku.com/index.php/vod/search.html?wd={keyword}&submit=",
-          "searchUseOnlyFirstWord": true,
-          "selectMedia": {
-            "distinguishChannelName": true,
-            "distinguishSubjectName": true
-          },
-          "selectorChannelFormatFlattened": {
-            "matchChannelName": "^(?<ch>.+?)(\\d+)?$",
-            "matchEpisodeSortFromName": "第\\s*(?<ep>.+)\\s*[话集]",
-            "selectChannelNames": "#NumTab > a",
-            "selectEpisodeLinksFromList": "",
-            "selectEpisodeLists": "#playlistbox",
-            "selectEpisodesFromList": "a"
-          },
-          "selectorChannelFormatNoChannel": {
-            "matchEpisodeSortFromName": "第\\s*(?<ep>.+)\\s*[话集]",
-            "selectEpisodeLinks": "",
-            "selectEpisodes": "#glist-1 > div.module-blocklist.scroll-box.scroll-box-y > div > a"
-          },
-          "selectorSubjectFormatA": {
-            "preferShorterName": true,
-            "selectLists": "body > div.container > div.left_row.fl > div.pannel.search_box.clearfix > ul.vodlist.clearfix > li > div.searchlist_img > a"
-          },
-          "selectorSubjectFormatIndexed": {
-            "preferShorterName": true,
-            "selectLinks": ".search-box .thumb-menu > a",
-            "selectNames": ".search-box .thumb-content > .thumb-txt"
-          },
-          "selectorSubjectFormatJsonPathIndexed": {
-            "preferShorterName": true,
-            "selectLinks": "$[*]['url', 'link']",
-            "selectNames": "$[*]['title','name']"
-          },
-          "subjectFormatId": "a"
-        }
-      },
-      "factoryId": "web-selector",
-      "id": "yishijie-dongman",
       "version": 2
     },
     {
