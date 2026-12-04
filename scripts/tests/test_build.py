@@ -1,8 +1,12 @@
 import contextlib
+from copy import deepcopy
 import io
+import json
+from pathlib import Path
+import tempfile
 import unittest
 
-from scripts.build import KAZUMI_BASE, build_subscription, select_source
+from scripts.build import KAZUMI_BASE, build_subscription, load_source_list, select_source
 from scripts.kazumi import convert_rule, css_path, json_path_join, xpath_to_css
 
 
@@ -21,6 +25,46 @@ class SubscriptionTests(unittest.TestCase):
             output = build_subscription([entry], lambda _, url: payload)
         self.assertEqual(output, {"schemaVersion": 2, "mediaSources": [{**wanted, "id": "fengche"}]})
 
+    def test_replace_overrides_nested_fields_without_mutating_upstream(self):
+        item = {
+            "factoryId": "web-selector",
+            "version": 2,
+            "tags": ["old", "extra"],
+            "arguments": {
+                "name": "MiFun",
+                "searchConfig": {
+                    "searchUrl": "https://example.org/?wd={keyword}",
+                    "matchVideo": {"matchVideoUrl": "old", "cookies": "quality=1080"},
+                },
+            },
+        }
+        entry = {
+            "upstream": "majosissi",
+            "id": "mifun",
+            "name": "MiFun",
+            "replace": {
+                "tags": ["new"],
+                "arguments": {"searchConfig": {"matchVideo": {"matchVideoUrl": "new", "enableNestedUrl": False}}},
+            },
+        }
+        original = deepcopy(item)
+        with contextlib.redirect_stdout(io.StringIO()):
+            output = build_subscription([entry], lambda *_: {"mediaSources": [item]})["mediaSources"][0]
+        expected = deepcopy(original)
+        expected["id"] = "mifun"
+        expected["tags"] = ["new"]
+        expected["arguments"]["searchConfig"]["matchVideo"].update(matchVideoUrl="new", enableNestedUrl=False)
+        self.assertEqual(output, expected)
+        self.assertEqual(item, original)
+
+    def test_source_list_requires_replace_to_be_an_object(self):
+        entry = {"upstream": "majosissi", "id": "mifun", "name": "MiFun", "replace": []}
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "my-list.json"
+            path.write_text(json.dumps([entry]), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "mifun.*replace"):
+                load_source_list(path)
+
     def test_ambiguous_partial_match_is_reported(self):
         entry = {"id": "fengche", "name": "风车动漫", "match": "contains"}
         with self.assertRaisesRegex(ValueError, "多个"):
@@ -33,6 +77,7 @@ class SubscriptionTests(unittest.TestCase):
             "name": "示例",
             "aliases": ["example"],
             "channelNames": ".routes > a",
+            "replace": {"arguments": {"searchConfig": {"matchVideo": {"matchVideoUrl": "custom"}}}},
         }
         rule = {
             "name": "example",
@@ -71,6 +116,7 @@ class SubscriptionTests(unittest.TestCase):
             "linkTemplate": "/show/{value}.html",
         })
         self.assertEqual(config["selectorChannelFormatFlattened"]["selectEpisodeLists"], 'ul[class="new-episodes"]')
+        self.assertEqual(config["matchVideo"]["matchVideoUrl"], "custom")
         self.assertNotEqual(initial["arguments"]["searchConfig"], config)
 
     def test_html_rule_converts_node_positions_and_search_url(self):

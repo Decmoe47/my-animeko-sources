@@ -81,7 +81,19 @@ def load_source_list(path):
             raise ValueError(f"{source_id} 的 match 需为 exact 或 contains")
         if "channelNames" in entry and (not isinstance(entry["channelNames"], str) or not entry["channelNames"].strip()):
             raise ValueError(f"{source_id} 的 channelNames 需为非空 CSS 字符串")
+        if "replace" in entry and not isinstance(entry["replace"], dict):
+            raise ValueError(f"{source_id} 的 replace 需为 JSON 对象")
     return entries
+
+
+def replace_fields(source, replacements):
+    result = source.copy()
+    for key, value in replacements.items():
+        original = source.get(key)
+        if isinstance(original, dict) and isinstance(value, dict):
+            value = replace_fields(original, value)
+        result[key] = value
+    return result
 
 
 def extract_native(payload):
@@ -157,6 +169,8 @@ def build_subscription(entries, get_json):
                     raise ValueError("上游条目缺少 factoryId 或 version")
                 source = {**item, "id": entry["id"]}
                 source_info = source["factoryId"]
+            if replacements := entry.get("replace"):
+                source = replace_fields(source, replacements)
         except (KeyError, TypeError, AttributeError, ValueError) as error:
             raise ValueError(f"{upstream} / {label}: {error}") from error
 

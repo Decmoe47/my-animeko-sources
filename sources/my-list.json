@@ -1,21 +1,149 @@
 [
-  {"upstream": "creamycake", "id": "xifan-dongman-next", "name": "稀饭动漫 Next", "aliases": ["稀饭动漫Next"]},
-  {"upstream": "creamycake", "id": "2k-dongman", "name": "2k动漫", "aliases": ["2K 动漫"]},
-  {"upstream": "creamycake", "id": "dida-yingshi", "name": "嘀嗒影视"},
-  {"upstream": "creamycake", "id": "qisefan", "name": "七色番"},
-  {"upstream": "creamycake", "id": "jibi-dongman", "name": "叽哔动漫"},
-  {"upstream": "creamycake", "id": "senzhiwu-dongman", "name": "森之屋动漫"},
-  {"upstream": "creamycake", "id": "dongman-gongheguo", "name": "动漫共和国"},
-  {"upstream": "creamycake", "id": "haixing-dongman", "name": "海星动漫"},
-  {"upstream": "creamycake", "id": "dilidili", "name": "嘀哩嘀哩"},
-  {"upstream": "creamycake", "id": "fanqie-dongman", "name": "番茄动漫"},
-  {"upstream": "majosissi", "id": "qiuzhi-dongman", "name": "秋之动漫"},
-  {"upstream": "majosissi", "id": "zhuiju-yingyuan", "name": "追剧影院"},
-  {"upstream": "majosissi", "id": "fengche-dongman", "name": "风车动漫"},
-  {"upstream": "majosissi", "id": "heimao-dongman", "name": "黑猫动漫"},
-  {"upstream": "majosissi", "id": "yishijie-dongman", "name": "异世界动漫"},
-  {"upstream": "majosissi", "id": "wedm", "name": "wedm"},
-  {"upstream": "majosissi", "id": "mifun", "name": "MiFun"},
-  {"upstream": "kazumi", "id": "kazumi-dm84", "name": "DM84", "aliases": ["动漫巴士"], "channelNames": "ul.play_from li"},
-  {"upstream": "kazumi", "id": "kazumi-lmm", "name": "路漫漫", "aliases": ["LMM"], "channelNames": "div.module-tab-content > div.module-tab-item > span"}
+  {
+    "upstream": "creamycake",
+    "id": "xifan-dongman-next",
+    "name": "稀饭动漫 Next",
+    "aliases": [
+      "稀饭动漫Next"
+    ]
+  },
+  {
+    "upstream": "creamycake",
+    "id": "2k-dongman",
+    "name": "2k动漫",
+    "aliases": [
+      "2K 动漫"
+    ]
+  },
+  {
+    "upstream": "creamycake",
+    "id": "dida-yingshi",
+    "name": "嘀嗒影视"
+  },
+  {
+    "upstream": "creamycake",
+    "id": "qisefan",
+    "name": "七色番"
+  },
+  {
+    "upstream": "creamycake",
+    "id": "jibi-dongman",
+    "name": "叽哔动漫"
+  },
+  {
+    "upstream": "creamycake",
+    "id": "senzhiwu-dongman",
+    "name": "森之屋动漫"
+  },
+  {
+    "upstream": "creamycake",
+    "id": "dongman-gongheguo",
+    "name": "动漫共和国"
+  },
+  {
+    "upstream": "creamycake",
+    "id": "haixing-dongman",
+    "name": "海星动漫"
+  },
+  {
+    "upstream": "creamycake",
+    "id": "dilidili",
+    "name": "嘀哩嘀哩",
+    "replace": {
+      "arguments": {
+        "description": "有广告"
+      }
+    }
+  },
+  {
+    "upstream": "creamycake",
+    "id": "fanqie-dongman",
+    "name": "番茄动漫"
+  },
+  {
+    "upstream": "majosissi",
+    "id": "zhuiju-yingyuan",
+    "name": "追剧影院"
+  },
+  {
+    "upstream": "majosissi",
+    "id": "fengche-dongman",
+    "name": "风车动漫(里番)",
+    "replace": {
+      "arguments": {
+        "searchConfig": {
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1",
+          "matchVideo": {
+            "matchNestedUrl": "^(?!https?://(?:bfbf123\\.xyz/\\?url=https?://)?(?:bfikuncdn|kkzycdn)\\.com(?::\\d+)?/).+(m3u8|vip|xigua\\.php).+\\?",
+            "matchVideoUrl": "^https?://bfbf123\\.xyz/\\?url=(?<v>https?://bfikuncdn\\.com/[^?#\\s]+\\.m3u8(?:\\?[^#\\s]*)?)(?:#[^\\s]*)?$|^https?://(?:bfikuncdn|kkzycdn)\\.com(?::\\d+)?/[^?#\\s]+\\.(?:m3u8|mp4|mkv)(?:[?#]\\S*)?$|^(?!https?://(?:bfikuncdn|kkzycdn)\\.com(?::\\d+)?/)(?:https?://(?!.*https?://).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?|.*(?:akamaized|bilivideo.com))",
+            "addHeadersToVideo": {
+              "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "upstream": "majosissi",
+    "id": "heimao-dongman",
+    "name": "黑猫动漫",
+    "replace": {
+      "arguments": {
+        "searchConfig": {
+          "matchVideo": {
+            "matchNestedUrl": "^(?!https?://(?:(?:(?:m|www)\\.)?(?:bmddm|baimaodm)\\.com/hdst/player/artplayer/index\\.html\\?url=https?://[^?&#\\s]+|svip\\.feifei-play\\.com/[^?&#\\s]+)\\.m3u8(?=[?&#]|$)).+(m3u8|vip|xigua\\.php).+\\?",
+            "matchVideoUrl": "^https?://(?:(?:m|www)\\.)?(?:bmddm|baimaodm)\\.com/hdst/player/artplayer/index\\.html\\?url=(?<v>https?://[^?&#\\s]+\\.m3u8(?:\\?[^&#\\s]*)?)(?=[&#]|$)|(^http(s)?:\\/\\/(?!.*http(s)?:\\/\\/).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?)|(akamaized)|(bilivideo.com)"
+          }
+        }
+      }
+    }
+  },
+  {
+    "upstream": "majosissi",
+    "id": "wedm",
+    "name": "wedm",
+    "replace": {
+      "arguments": {
+        "searchConfig": {
+          "matchVideo": {
+            "matchNestedUrl": "^(?!https?://(?:vip\\.ffzy-plays|svip\\.feifei-play)\\.com/).+(m3u8|vip|xigua\\.php).+\\?",
+            "matchVideoUrl": "^https?://(?:vip\\.ffzy-plays|svip\\.feifei-play)\\.com/[^?#\\s]+\\.(?:m3u8|mp4|mkv)(?:[?#]\\S*)?$|^(?!https?://(?:vip\\.ffzy-plays|svip\\.feifei-play)\\.com/)(?:https?://(?!.*https?://).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?|.*(?:akamaized|bilivideo.com))"
+          }
+        }
+      }
+    }
+  },
+  {
+    "upstream": "majosissi",
+    "id": "mifun",
+    "name": "MiFun",
+    "replace": {
+      "arguments": {
+        "searchConfig": {
+          "matchVideo": {
+            "matchVideoUrl": "(?i)^https?://(?![^?#\\s]*\\.ts(?:[?#]|$))(?:(?:[a-z0-9-]+\\.)*(?:bilivideo|akamaized|szbdyd)\\.com/|(?:[a-z0-9-]+\\.)*(?:sign\\.bytetos|sign\\.byteimg|mcloud\\.139|cloudflarestorage|tos-cn)\\.com/\\S*(?:-expires|-signature)|[^/?#\\s]+(?:/[^/?#\\s]+)*/video/(?:tos/[^?#\\s]+|[^?#\\s]*\\?(?:[^#\\s]*&)?mime_type=video))\\S*$"
+          }
+        }
+      }
+    }
+  },
+  {
+    "upstream": "kazumi",
+    "id": "kazumi-dm84",
+    "name": "DM84",
+    "aliases": [
+      "动漫巴士"
+    ],
+    "channelNames": "ul.play_from li"
+  },
+  {
+    "upstream": "kazumi",
+    "id": "kazumi-lmm",
+    "name": "路漫漫",
+    "aliases": [
+      "LMM"
+    ],
+    "channelNames": "div.module-tab-content > div.module-tab-item > span"
+  }
 ]

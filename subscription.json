@@ -741,12 +741,12 @@
           "matchVideo": {
             "addHeadersToVideo": {
               "referer": "",
-              "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3"
+              "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1"
             },
             "cookies": "quality=1080",
             "enableNestedUrl": true,
-            "matchNestedUrl": "^.+(m3u8|vip|xigua\\.php).+\\?",
-            "matchVideoUrl": "(^http(s)?:\\/\\/(?!.*http(s)?:\\/\\/).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?)|(akamaized)|(bilivideo.com)"
+            "matchNestedUrl": "^(?!https?://(?:bfbf123\\.xyz/\\?url=https?://)?(?:bfikuncdn|kkzycdn)\\.com(?::\\d+)?/).+(m3u8|vip|xigua\\.php).+\\?",
+            "matchVideoUrl": "^https?://bfbf123\\.xyz/\\?url=(?<v>https?://bfikuncdn\\.com/[^?#\\s]+\\.m3u8(?:\\?[^#\\s]*)?)(?:#[^\\s]*)?$|^https?://(?:bfikuncdn|kkzycdn)\\.com(?::\\d+)?/[^?#\\s]+\\.(?:m3u8|mp4|mkv)(?:[?#]\\S*)?$|^(?!https?://(?:bfikuncdn|kkzycdn)\\.com(?::\\d+)?/)(?:https?://(?!.*https?://).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?|.*(?:akamaized|bilivideo.com))"
           },
           "onlySupportsPlayers": [],
           "rawBaseUrl": "",
@@ -786,7 +786,8 @@
             "selectLinks": "$[*]['url', 'link']",
             "selectNames": "$[*]['title','name']"
           },
-          "subjectFormatId": "indexed"
+          "subjectFormatId": "indexed",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1"
         }
       },
       "factoryId": "web-selector",
@@ -811,8 +812,8 @@
             },
             "cookies": "quality=1080",
             "enableNestedUrl": true,
-            "matchNestedUrl": "^.+(m3u8|vip|xigua\\.php).+\\?",
-            "matchVideoUrl": "(^http(s)?:\\/\\/(?!.*http(s)?:\\/\\/).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?)|(akamaized)|(bilivideo.com)"
+            "matchNestedUrl": "^(?!https?://(?:(?:(?:m|www)\\.)?(?:bmddm|baimaodm)\\.com/hdst/player/artplayer/index\\.html\\?url=https?://[^?&#\\s]+|svip\\.feifei-play\\.com/[^?&#\\s]+)\\.m3u8(?=[?&#]|$)).+(m3u8|vip|xigua\\.php).+\\?",
+            "matchVideoUrl": "^https?://(?:(?:m|www)\\.)?(?:bmddm|baimaodm)\\.com/hdst/player/artplayer/index\\.html\\?url=(?<v>https?://[^?&#\\s]+\\.m3u8(?:\\?[^&#\\s]*)?)(?=[&#]|$)|(^http(s)?:\\/\\/(?!.*http(s)?:\\/\\/).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?)|(akamaized)|(bilivideo.com)"
           },
           "onlySupportsPlayers": [],
           "rawBaseUrl": "",
@@ -935,8 +936,8 @@
             },
             "cookies": "quality=1080",
             "enableNestedUrl": true,
-            "matchNestedUrl": "^.+(m3u8|vip|xigua\\.php).+\\?",
-            "matchVideoUrl": "(^http(s)?:\\/\\/(?!.*http(s)?:\\/\\/).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?)|(akamaized)|(bilivideo.com)"
+            "matchNestedUrl": "^(?!https?://(?:vip\\.ffzy-plays|svip\\.feifei-play)\\.com/).+(m3u8|vip|xigua\\.php).+\\?",
+            "matchVideoUrl": "^https?://(?:vip\\.ffzy-plays|svip\\.feifei-play)\\.com/[^?#\\s]+\\.(?:m3u8|mp4|mkv)(?:[?#]\\S*)?$|^(?!https?://(?:vip\\.ffzy-plays|svip\\.feifei-play)\\.com/)(?:https?://(?!.*https?://).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?|.*(?:akamaized|bilivideo.com))"
           },
           "rawBaseUrl": "",
           "searchRemoveSpecial": true,
@@ -994,7 +995,7 @@
             "cookies": "quality=1080",
             "enableNestedUrl": true,
             "matchNestedUrl": "$^",
-            "matchVideoUrl": "(^http(s)?:\\/\\/(?!.*http).+(sign\\.bytetos|sign\\.byteimg|mcloud\\.139|cloudflarestorage|tos-cn)\\.com(?!.*\\.ts).+(-expires|-signature))|((bilivideo|akamaized|szbdyd)\\.com(?!.*\\.ts))|(\\/video\\/tos\\/)|(\\/video\\/.*mime_type=video)"
+            "matchVideoUrl": "(?i)^https?://(?![^?#\\s]*\\.ts(?:[?#]|$))(?:(?:[a-z0-9-]+\\.)*(?:bilivideo|akamaized|szbdyd)\\.com/|(?:[a-z0-9-]+\\.)*(?:sign\\.bytetos|sign\\.byteimg|mcloud\\.139|cloudflarestorage|tos-cn)\\.com/\\S*(?:-expires|-signature)|[^/?#\\s]+(?:/[^/?#\\s]+)*/video/(?:tos/[^?#\\s]+|[^?#\\s]*\\?(?:[^#\\s]*&)?mime_type=video))\\S*$"
           },
           "searchUrl": "https://ios.mifun.org/vodsearch/?wd={keyword}",
           "searchUseOnlyFirstWord": true,
