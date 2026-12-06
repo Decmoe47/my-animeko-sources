@@ -137,14 +137,5 @@
       "动漫巴士"
     ],
     "channelNames": "ul.play_from li"
-  },
-  {
-    "upstream": "kazumi",
-    "id": "kazumi-lmm",
-    "name": "路漫漫",
-    "aliases": [
-      "LMM"
-    ],
-    "channelNames": "div.module-tab-content > div.module-tab-item > span"
   }
 ]
