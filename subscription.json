@@ -663,7 +663,7 @@
     },
     {
       "arguments": {
-        "description": "",
+        "description": "有广告",
         "iconUrl": "https://dmfc002.cc/template/zhiyan/assets/favicon.ico",
         "name": "风车动漫(里番)",
         "searchConfig": {
@@ -931,45 +931,6 @@
       "tags": [
         "hls-ads"
       ],
-      "version": 2
-    },
-    {
-      "arguments": {
-        "description": "KazumiRules / LMM · https://www.lmm21.com/",
-        "iconUrl": "https://www.lmm21.com/favicon.ico",
-        "name": "路漫漫",
-        "searchConfig": {
-          "channelFormatId": "index-grouped",
-          "matchVideo": {
-            "addHeadersToVideo": {
-              "referer": "",
-              "userAgent": ""
-            },
-            "cookies": "",
-            "enableNestedUrl": true,
-            "matchNestedUrl": "(?i)^https?://[^?#]+(?:m3u8|vip|xigua\\.php)[^?#]*\\?",
-            "matchVideoUrl": "(?i)^https?://(?!.*https?://).+(?:\\.(?:m3u8|mp4|mkv|webm|flv)(?:$|[?#])|(?:akamaized|bilivideo|bdxiguavod)\\b)"
-          },
-          "rawBaseUrl": "https://www.lmm21.com/",
-          "searchUrl": "https://www.lmm21.com/index.php/ajax/suggest?mid=1&wd={keyword}",
-          "selectorChannelFormatFlattened": {
-            "matchChannelName": "",
-            "matchEpisodeSortFromName": "^\\s*(?:第\\s*)?(?<ep>\\d+(?:\\.\\d+)?)\\s*(?:[话話集期]|$)",
-            "selectChannelNames": "div.module-tab-content > div.module-tab-item > span",
-            "selectEpisodeLists": "div[class*=\"module-player-list\"]",
-            "selectEpisodesFromList": "a[href*=\"/play/\"]"
-          },
-          "selectorSubjectFormatJsonPathIndexed": {
-            "linkTemplate": "https://www.lmm21.com/index.php/vod/detail/id/{value}.html",
-            "selectLinks": "$.list[*].id",
-            "selectNames": "$.list[*].name"
-          },
-          "subjectFormatId": "json-path-indexed",
-          "userAgent": ""
-        }
-      },
-      "factoryId": "web-selector",
-      "id": "kazumi-lmm",
       "version": 2
     }
   ],
