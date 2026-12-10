@@ -149,7 +149,7 @@
           "超清K": 6
         },
         "description": "",
-        "iconUrl": "https://www.didahd.pro/template/mytheme/statics/img/favicon.ico",
+        "iconUrl": "https://www.didahd.xyz/template/mytheme/statics/img/favicon.ico",
         "name": "嘀嗒影视",
         "searchConfig": {
           "channelFormatId": "index-grouped",
@@ -162,7 +162,7 @@
             "matchNestedUrl": "$^",
             "matchVideoUrl": "(^http(s)?:\\/\\/(?!.*http).+\\.(mp4|m3u8|flv|mkv))|(url=(?<v>http(s)?:\\/\\/.+\\.(mp4|m3u8|flv|mkv)))|(^http(s)?:\\/\\/(?!.*http).+(sign\\.bytetos|sign\\.byteimg|mcloud\\.139|cloudflarestorage|tos-cn)\\.com(?!.*\\.ts).+(-expires|-signature))|((bilivideo|akamaized|szbdyd)\\.com(?!.*\\.ts))|(\\/video\\/tos\\/)|(\\/video\\/.*mime_type=video)"
           },
-          "searchUrl": "https://www.didahd.pro/search/-------------.html?wd={keyword}&submit=",
+          "searchUrl": "https://www.didahd.xyz/search/-------------.html?wd={keyword}&submit=",
           "searchUseOnlyFirstWord": true,
           "selectorChannelFormatFlattened": {
             "matchChannelName": "(.*超清.*)",
