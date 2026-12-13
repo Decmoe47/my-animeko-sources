@@ -150,7 +150,15 @@ def convert_chapters(rule, channel_names):
     if rule.get("chapterMode", "xpath") != "xpath":
         raise ValueError("暂未支持 Kazumi 的 API 剧集规则")
     roads = css_path(xpath_to_css(rule.get("chapterRoads")))
-    episodes = final_anchor(xpath_to_css(rule.get("chapterResult")), "chapterResult")
+    result = rule.get("chapterResult")
+    # DM84 1.5: every sibling branch is already covered by //li/a.
+    if result == (
+        "//a[text()='1']/parent::li/a | "
+        "//a[text()='1']/parent::li/following-sibling::li/a | "
+        "//a[text()='1']/parent::li/preceding-sibling::li/a | //li/a"
+    ):
+        result = "//li/a"
+    episodes = final_anchor(xpath_to_css(result), "chapterResult")
     if rule.get("muliSources", True):
         if not channel_names:
             raise ValueError("多线路源需要在筛选名单填写 Animeko 的 channelNames 选择器")

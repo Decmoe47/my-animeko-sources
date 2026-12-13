@@ -7,7 +7,7 @@ import tempfile
 import unittest
 
 from scripts.build import KAZUMI_BASE, build_subscription, load_source_list, select_source
-from scripts.kazumi import convert_rule, css_path, json_path_join, xpath_to_css
+from scripts.kazumi import convert_chapters, convert_rule, css_path, json_path_join, xpath_to_css
 
 
 class SubscriptionTests(unittest.TestCase):
@@ -136,6 +136,21 @@ class SubscriptionTests(unittest.TestCase):
         self.assertEqual(config["searchUrl"], "https://example.org/search?wd={keyword}")
         self.assertEqual(config["selectorSubjectFormatA"]["selectLists"], "div > div:nth-of-type(3) > ul > li div > a:nth-of-type(2)")
         self.assertEqual(config["selectorChannelFormatNoChannel"]["selectEpisodes"], 'ul[id="episodes"] li > a')
+
+    def test_dm84_union_requires_covering_branch(self):
+        branches = [
+            "//a[text()='1']/parent::li/a",
+            "//a[text()='1']/parent::li/following-sibling::li/a",
+            "//a[text()='1']/parent::li/preceding-sibling::li/a",
+            "//li/a",
+        ]
+        rule = {"chapterRoads": "//div[@id='play_list']/ul", "chapterResult": " | ".join(branches)}
+        config = convert_chapters(rule, "ul.play_from li")["selectorChannelFormatFlattened"]
+        self.assertEqual(config["selectEpisodeLists"], 'div[id="play_list"] > ul')
+        self.assertEqual(config["selectEpisodesFromList"], "li > a")
+        rule["chapterResult"] = " | ".join(branches[:-1])
+        with self.assertRaisesRegex(ValueError, "XPath"):
+            convert_chapters(rule, "ul.play_from li")
 
     def test_json_array_at_bracket_property(self):
         self.assertEqual(json_path_join("$['results']", "$.title"), "$['results'][*].title")

@@ -51,19 +51,44 @@
     "name": "嘀哩嘀哩",
     "replace": {
       "arguments": {
-        "description": "有广告"
+        "description": "有广告",
+        "searchConfig": {
+          "selectorChannelFormatFlattened": {
+            "selectEpisodesFromList": "a[href] span",
+            "selectEpisodeLinksFromList": "a[href]"
+          }
+        }
       }
     }
   },
   {
     "upstream": "creamycake",
     "id": "fanqie-dongman",
-    "name": "番茄动漫"
+    "name": "番茄动漫",
+    "replace": {
+      "arguments": {
+        "searchConfig": {
+          "matchVideo": {
+            "matchVideoUrl": "(?i)^(?:https?://[^/?#]+\\.top/\\?url=)?(?<v>https?://(?:play\\.xluuss\\.com|hn\\.bfvvs\\.com|play\\.subokk\\.com|v\\d+\\.tlkqc\\.com|(?:[\\w-]+\\.)*wujinwsym3u8\\.com)/[^?#\\s]+\\.(?:mp4|mkv|m3u8|flv)(?:\\?[^#\\s]*)?)(?:#\\S*)?$",
+            "matchNestedUrl": "(?i)^(?!(?:https?://[^/?#]+\\.top/\\?url=)?https?://[^?#]+\\.(?:m3u8|mp4|mkv|flv|ts)(?:[?#]|$)).+(m3u8|vip|xigua\\.php).+\\?"
+          }
+        }
+      }
+    }
   },
   {
     "upstream": "majosissi",
     "id": "zhuiju-yingyuan",
-    "name": "追剧影院"
+    "name": "追剧影院",
+    "replace": {
+      "arguments": {
+        "searchConfig": {
+          "matchVideo": {
+            "matchNestedUrl": "^(?!https?://vip\\.lz-cdn\\d+\\.com/[^?#]+\\.(?:m3u8|mp4|mkv|ts)(?:[?#]|$)).+(m3u8|vip|xigua\\.php).+\\?"
+          }
+        }
+      }
+    }
   },
   {
     "upstream": "majosissi",
@@ -108,8 +133,8 @@
       "arguments": {
         "searchConfig": {
           "matchVideo": {
-            "matchNestedUrl": "^(?!https?://(?:vip\\.ffzy-plays|svip\\.feifei-play)\\.com/).+(m3u8|vip|xigua\\.php).+\\?",
-            "matchVideoUrl": "^https?://(?:vip\\.ffzy-plays|svip\\.feifei-play)\\.com/[^?#\\s]+\\.(?:m3u8|mp4|mkv)(?:[?#]\\S*)?$|^(?!https?://(?:vip\\.ffzy-plays|svip\\.feifei-play)\\.com/)(?:https?://(?!.*https?://).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?|.*(?:akamaized|bilivideo.com))"
+            "matchNestedUrl": "^(?!https?://(?:vip\\.dytt-hot|vip\\.ffzy-plays|svip\\.feifei-play)\\.com/).+(m3u8|vip|xigua\\.php).+\\?",
+            "matchVideoUrl": "^https?://(?:vip\\.dytt-hot|vip\\.ffzy-plays|svip\\.feifei-play)\\.com/[^?#\\s]+\\.(?:m3u8|mp4|mkv)(?:[?#]\\S*)?$|^(?!https?://(?:vip\\.dytt-hot|vip\\.ffzy-plays|svip\\.feifei-play)\\.com/)(?:https?://(?!.*https?://).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?|.*(?:akamaized|bilivideo.com))"
           }
         }
       }
@@ -122,6 +147,9 @@
     "replace": {
       "arguments": {
         "searchConfig": {
+          "selectorChannelFormatFlattened": {
+            "selectEpisodesFromList": "a[href]:not(.hl-show-list)"
+          },
           "matchVideo": {
             "matchVideoUrl": "(?i)^https?://(?![^?#\\s]*\\.ts(?:[?#]|$))(?:(?:[a-z0-9-]+\\.)*(?:bilivideo|akamaized|szbdyd)\\.com/|(?:[a-z0-9-]+\\.)*(?:sign\\.bytetos|sign\\.byteimg|mcloud\\.139|cloudflarestorage|tos-cn)\\.com/\\S*(?:-expires|-signature)|[^/?#\\s]+(?:/[^/?#\\s]+)*/video/(?:tos/[^?#\\s]+|[^?#\\s]*\\?(?:[^#\\s]*&)?mime_type=video))\\S*$"
           }
@@ -136,6 +164,15 @@
     "aliases": [
       "动漫巴士"
     ],
-    "channelNames": "ul.play_from li"
+    "channelNames": "ul.play_from li",
+    "replace": {
+      "arguments": {
+        "searchConfig": {
+          "matchVideo": {
+            "matchNestedUrl": "(?i)^https?://(?![^?#]+\\.(?:m3u8|mp4|mkv|webm|flv)\\?)[^?#]+(?:m3u8|vip|xigua\\.php)[^?#]*\\?"
+          }
+        }
+      }
+    }
   }
 ]

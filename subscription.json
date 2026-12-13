@@ -502,9 +502,9 @@
             "matchChannelName": "",
             "matchEpisodeSortFromName": "第\\s*(?<ep>.+)\\s*[话集]",
             "selectChannelNames": "span.pk_time",
-            "selectEpisodeLinksFromList": "a",
+            "selectEpisodeLinksFromList": "a[href]",
             "selectEpisodeLists": "ul.clear",
-            "selectEpisodesFromList": "a span"
+            "selectEpisodesFromList": "a[href] span"
           },
           "selectorSubjectFormatA": {
             "preferShorterName": true,
@@ -546,8 +546,8 @@
             },
             "cookies": "quality=1080",
             "enableNestedUrl": true,
-            "matchNestedUrl": "^.+(m3u8|vip|xigua\\.php).+\\?",
-            "matchVideoUrl": "(^https?:\\/\\/(?:play\\.xluuss\\.com|hn\\.bfvvs\\.com|play\\.subokk\\.com).+((\\.mp4)|(\\.mkv)|(\\.m3u8$)).*(\\?.+)?)|(.+top/\\?url=(?<v>https?:\\/\\/(?:play\\.xluuss\\.com|hn\\.bfvvs\\.com|play\\.subokk\\.com).+))|(^https?://(?:[^/]+\\.)?wujinwsym3u8\\.com/.+\\.(?:mp4|m3u8|flv|mkv)(?:\\?.+)?)",
+            "matchNestedUrl": "(?i)^(?!(?:https?://[^/?#]+\\.top/\\?url=)?https?://[^?#]+\\.(?:m3u8|mp4|mkv|flv|ts)(?:[?#]|$)).+(m3u8|vip|xigua\\.php).+\\?",
+            "matchVideoUrl": "(?i)^(?:https?://[^/?#]+\\.top/\\?url=)?(?<v>https?://(?:play\\.xluuss\\.com|hn\\.bfvvs\\.com|play\\.subokk\\.com|v\\d+\\.tlkqc\\.com|(?:[\\w-]+\\.)*wujinwsym3u8\\.com)/[^?#\\s]+\\.(?:mp4|mkv|m3u8|flv)(?:\\?[^#\\s]*)?)(?:#\\S*)?$",
             "scanDomMediaUrls": true,
             "scanInlineScriptUrls": true
           },
@@ -613,7 +613,7 @@
             },
             "cookies": "quality=1080",
             "enableNestedUrl": true,
-            "matchNestedUrl": "^.+(m3u8|vip|xigua\\.php).+\\?",
+            "matchNestedUrl": "^(?!https?://vip\\.lz-cdn\\d+\\.com/[^?#]+\\.(?:m3u8|mp4|mkv|ts)(?:[?#]|$)).+(m3u8|vip|xigua\\.php).+\\?",
             "matchVideoUrl": "(^http(s)?:\\/\\/(?!.*http(s)?:\\/\\/).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?)|(akamaized)|(bilivideo.com)"
           },
           "onlySupportsPlayers": [],
@@ -810,8 +810,8 @@
             },
             "cookies": "quality=1080",
             "enableNestedUrl": true,
-            "matchNestedUrl": "^(?!https?://(?:vip\\.ffzy-plays|svip\\.feifei-play)\\.com/).+(m3u8|vip|xigua\\.php).+\\?",
-            "matchVideoUrl": "^https?://(?:vip\\.ffzy-plays|svip\\.feifei-play)\\.com/[^?#\\s]+\\.(?:m3u8|mp4|mkv)(?:[?#]\\S*)?$|^(?!https?://(?:vip\\.ffzy-plays|svip\\.feifei-play)\\.com/)(?:https?://(?!.*https?://).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?|.*(?:akamaized|bilivideo.com))"
+            "matchNestedUrl": "^(?!https?://(?:vip\\.dytt-hot|vip\\.ffzy-plays|svip\\.feifei-play)\\.com/).+(m3u8|vip|xigua\\.php).+\\?",
+            "matchVideoUrl": "^https?://(?:vip\\.dytt-hot|vip\\.ffzy-plays|svip\\.feifei-play)\\.com/[^?#\\s]+\\.(?:m3u8|mp4|mkv)(?:[?#]\\S*)?$|^(?!https?://(?:vip\\.dytt-hot|vip\\.ffzy-plays|svip\\.feifei-play)\\.com/)(?:https?://(?!.*https?://).+((\\.mp4)|(\\.mkv)|(m3u8)).*(\\?.+)?|.*(?:akamaized|bilivideo.com))"
           },
           "rawBaseUrl": "",
           "searchRemoveSpecial": true,
@@ -879,7 +879,7 @@
             "selectChannelNames": ".hl-rb-tips span.hl-text-site",
             "selectEpisodeLinksFromList": "",
             "selectEpisodeLists": ".hl-tabs-box .hl-list-wrap",
-            "selectEpisodesFromList": "a"
+            "selectEpisodesFromList": "a[href]:not(.hl-show-list)"
           },
           "selectorSubjectFormatA": {
             "preferShorterName": true,
@@ -895,8 +895,8 @@
     },
     {
       "arguments": {
-        "description": "KazumiRules / DM84 · https://dmbus.cc/",
-        "iconUrl": "https://dmbus.cc/favicon.ico",
+        "description": "KazumiRules / DM84 · https://dm84.top/",
+        "iconUrl": "https://dm84.top/favicon.ico",
         "name": "DM84",
         "searchConfig": {
           "channelFormatId": "index-grouped",
@@ -907,20 +907,20 @@
             },
             "cookies": "",
             "enableNestedUrl": true,
-            "matchNestedUrl": "(?i)^https?://[^?#]+(?:m3u8|vip|xigua\\.php)[^?#]*\\?",
+            "matchNestedUrl": "(?i)^https?://(?![^?#]+\\.(?:m3u8|mp4|mkv|webm|flv)\\?)[^?#]+(?:m3u8|vip|xigua\\.php)[^?#]*\\?",
             "matchVideoUrl": "(?i)^https?://(?!.*https?://).+(?:\\.(?:m3u8|mp4|mkv|webm|flv)(?:$|[?#])|(?:akamaized|bilivideo|bdxiguavod)\\b)"
           },
-          "rawBaseUrl": "https://dmbus.cc/",
-          "searchUrl": "https://dmbus.cc/s----------.html?wd={keyword}",
+          "rawBaseUrl": "https://dm84.top/",
+          "searchUrl": "https://dm84.top/s----------.html?wd={keyword}",
           "selectorChannelFormatFlattened": {
             "matchChannelName": "",
             "matchEpisodeSortFromName": "^\\s*(?:第\\s*)?(?<ep>\\d+(?:\\.\\d+)?)\\s*(?:[话話集期]|$)",
             "selectChannelNames": "ul.play_from li",
-            "selectEpisodeLists": "div > div:nth-of-type(4) > div > ul",
+            "selectEpisodeLists": "div[id=\"play_list\"] > ul",
             "selectEpisodesFromList": "li > a"
           },
           "selectorSubjectFormatA": {
-            "selectLists": "div > div:nth-of-type(3) > ul > li div > a:nth-of-type(2)"
+            "selectLists": "ul[class=\"v_list\"] > li a[class=\"title\"]"
           },
           "subjectFormatId": "a",
           "userAgent": ""
